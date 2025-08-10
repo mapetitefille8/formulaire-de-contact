@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Formulaire de contact</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="form-container">
+      <div class="left">
+        <div class="bubble">Bonjour !</div>
+        <div class="bubble">
+          Nous restons à votre disposition pour répondre à toutes vos questions.
+        </div>
+      </div>
+
+      <div class="right">
+        <h2>Nous contacter</h2>
+        <p>
+          Notre équipe est à votre disposition pour vous offrir un service de
+          qualité.
+        </p>
+        <form>
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Entrez votre email"
+            required
+          />
+          <label for="nom">Nom</label>
+          <input
+            type="text"
+            id="nom"
+            name="nom"
+            placeholder="Entrez votre nom"
+            required
+          />
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Écrivez votre message"
+            rows="5"
+          ></textarea>
+          <button type="submit">Envoyer</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

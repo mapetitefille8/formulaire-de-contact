@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: url(images/woman-laptop-call-center-agent-600nw-2461988991.jpg)
+    center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(6px);
+  z-index: 0;
+}
+
+.form-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 90%;
+  max-width: 800px;
+  gap: 20px;
+  background-color: #fff;
+  height: auto;
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  z-index: 1; 
+}
+
+.left {
+  background: url(images/woman-laptop-call-center-agent-600nw-2461988991.jpg)
+    center/cover no-repeat;
+  position: relative;
+}
+
+.bubble {
+  background-color: #fff;
+  position: relative;
+  top: 300px;
+  margin: 10px;
+  padding: 10px 15px;
+  border-radius: 20px;
+  max-width: max-content;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.right {
+  margin: 20px;
+  max-width: 350px;
+}
+
+.right h2 {
+  margin-bottom: 10px;
+  color: #1290b3;
+  font-size: 3vmin;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.right p {
+  margin-bottom: 20px;
+  font-size: 2vmin;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+form input,
+textarea,
+button {
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: none;
+  max-width: 90%;
+  outline: none;
+  border: 1px solid #ccc;
+}
+
+form input:focus,
+textarea:focus {
+  box-shadow: 0px 0px 2px #1290b3;
+}
+
+form textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+form label {
+  margin-bottom: 5px;
+  color: #1290b3;
+  font-size: 2vmin;
+}
+
+form button {
+  margin-top: 20px;
+  font-weight: 600;
+  color: #fff;
+  background-color: #1290b3;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #0c718d;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .form-container {
+    grid-template-columns: 1fr;
+    max-width: 95%;
+  }
+
+  .left {
+    min-height: 300px;
+  }
+
+  .bubble {
+    position: relative;
+    top: 150px;
+    font-size: 14px;
+  }
+
+  .right {
+    max-width: 100%;
+    margin: 10px;
+  }
+
+  form input,
+  textarea,
+  button {
+    max-width: 100%;
+  }
+
+  .right h2 {
+    font-size: 20px;
+  }
+
+  .right p {
+    font-size: 14px;
+  }
+}
